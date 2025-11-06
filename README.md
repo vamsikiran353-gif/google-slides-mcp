@@ -2,6 +2,10 @@
 
 A Model Context Protocol (MCP) server that provides tools for interacting with Google Slides presentations. This server allows you to create new slides and add rectangles to existing slides.
 
+<a href="https://glama.ai/mcp/servers/@vamsikiran353-gif/google-slides-mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@vamsikiran353-gif/google-slides-mcp/badge" alt="Google Slides Server MCP server" />
+</a>
+
 ## Features
 
 - **Create New Slides**: Add blank slides to existing Google Slides presentations
